@@ -1,6 +1,6 @@
 # IYPT Research Notes
 
-This repository contains my research notes, analysis, and experimental work for the **International Young Physicists’ Tournament (IYPT)**.
+This repository contains my research notes, analysis, and experimental work for the **German Young Physicists’ Tournament (GYPT)**.
 
 It is a working record of my research process: initial understanding of the problem, theoretical modelling, experimental design, data collection, analysis, and final presentation materials.
 
