@@ -1,23 +1,37 @@
 # IYPT Research Notes
 
-This repository contains my research notes for the International Young Physicists' Tournament (IYPT).
+This repository contains my research notes, analysis, and experimental work for the **International Young Physicists’ Tournament (IYPT)**.
 
-## Current contents
+It is a working record of my research process: initial understanding of the problem, theoretical modelling, experimental design, data collection, analysis, and final presentation materials.
+
+## Current Contents
 
 | File | Description |
-|------|-------------|
-| `Initial understanding and equations.pdf` | My first analysis of the problem, including my understanding of the physical situation, assumptions, and relevant equations. |
-| `Research progress - experiment.docx` | Ongoing documentation of my experimental work — setup, procedure, and observations. |
+|---|---|
+| [`Initial understanding and equations.pdf`](./Initial%20understanding%20and%20equations.pdf) | My initial analysis of the problem, including the physical situation, key assumptions, and relevant equations. |
+| [`Research progress - experiment.docx`](./Research%20progress%20-%20experiment.docx) | Ongoing documentation of the experimental work, including the setup, procedure, observations, and preliminary results. |
+| [`Updated stand.mp4`](./Updated%20stand.mp4) | Video showing the current experimental stand and its progress. |
 
-## What this repository will include
+## Research Workflow
 
-As my research progresses, I plan to add:
+My research follows this process:
 
-- More detailed notes and derivations
-- Experimental data and analysis
-- Numerical simulations, if needed
-- References and sources
-- A final analysis and presentation materials
+1. **Understand the problem** — identify the physical system, relevant variables, and assumptions.
+2. **Develop a theoretical model** — derive equations and make predictions.
+3. **Design and build the experiment** — construct the apparatus and define the measurement procedure.
+4. **Collect and analyse data** — test the model, identify trends, and evaluate uncertainties.
+5. **Refine the model** — improve assumptions, equations, or experimental setup where needed.
+6. **Prepare the final solution** — produce a clear explanation, analysis, and presentation.
+
+## Planned Additions
+
+As the research develops, this repository will include:
+
+- More detailed theoretical notes and derivations.
+- Experimental data, graphs, and uncertainty analysis.
+- Numerical simulations, if required.
+- References and sources used during the research.
+- A final analysis and presentation materials.
 
 ## Status
 
