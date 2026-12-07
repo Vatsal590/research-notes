@@ -1,16 +1,17 @@
 # IYPT Research Notes
 
-This repository contains my research notes, analysis, and experimental work for the **German Young Physicists’ Tournament (GYPT)**.
+This repository contains my research notes, theoretical analysis, and experimental work for the **German Young Physicists’ Tournament (GYPT)**.
 
-It is a working record of my research process: initial understanding of the problem, theoretical modelling, experimental design, data collection, analysis, and final presentation materials.
+It is a working record of my research process, including my initial understanding of the problem, theoretical modelling, experimental design, data collection, analysis, and final presentation materials.
 
 ## Current Contents
 
 | File | Description |
 |---|---|
-| [`Initial understanding and equations.pdf`](./Initial%20understanding%20and%20equations.pdf) | My initial analysis of the problem, including the physical situation, key assumptions, and relevant equations. |
-| [`Research progress - experiment.docx`](./Research%20progress%20-%20experiment.docx) | Ongoing documentation of the experimental work, including the setup, procedure, observations, and preliminary results. |
-| [`Updated stand.mp4`](./Updated%20stand.mp4) | Video showing the current experimental stand and its progress. |
+| `Energy, Driving Constraints, Non-Holonomic Constraint.pdf` | Notes on the energy of the system, driving constraints, and non-holonomic constraints relevant to the problem. |
+| `Initial understanding and equations.pdf` | My initial analysis of the problem, including the physical situation, key assumptions, and relevant equations. |
+| `Research progress - experiment.docx` | Ongoing documentation of the experimental work, including the setup, procedure, observations, and preliminary results. |
+| `Updated stand.mp4` | Video showing the current experimental stand and its progress. |
 
 ## Research Workflow
 
@@ -20,8 +21,12 @@ My research follows this process:
 2. **Develop a theoretical model** — derive equations and make predictions.
 3. **Design and build the experiment** — construct the apparatus and define the measurement procedure.
 4. **Collect and analyse data** — test the model, identify trends, and evaluate uncertainties.
-5. **Refine the model** — improve assumptions, equations, or experimental setup where needed.
+5. **Refine the model** — improve assumptions, equations, or the experimental setup where needed.
 6. **Prepare the final solution** — produce a clear explanation, analysis, and presentation.
+
+## Current Focus
+
+The current work focuses on understanding the physical behaviour of the system, particularly the role of energy, driving constraints, and non-holonomic constraints. These notes help connect the theoretical model with the experimental setup and observations.
 
 ## Planned Additions
 
