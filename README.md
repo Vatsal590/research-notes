@@ -1,17 +1,19 @@
 # IYPT Research Notes
 
-This repository contains my research notes, theoretical analysis, and experimental work for the **German Young Physicists’ Tournament (GYPT)**.
+This repository contains my research notes, theoretical analysis, and experimental work for the **German Young Physicists' Tournament (GYPT)**.
 
 It is a working record of my research process, including my initial understanding of the problem, theoretical modelling, experimental design, data collection, analysis, and final presentation materials.
 
 ## Current Contents
 
 | File | Description |
-|---|---|
-| `Energy, Driving Constraints, Non-Holonomic Constraint.pdf` | Notes on the energy of the system, driving constraints, and non-holonomic constraints relevant to the problem. |
-| `Initial understanding and equations.pdf` | My initial analysis of the problem, including the physical situation, key assumptions, and relevant equations. |
-| `Research progress - experiment.docx` | Ongoing documentation of the experimental work, including the setup, procedure, observations, and preliminary results. |
-| `Updated stand.mp4` | Video showing the current experimental stand and its progress. |
+|------|-------------|
+| Energy, Driving Constraints, Non-Holonomic Constraint.pdf | Notes on the energy of the system, driving constraints, and non-holonomic constraints relevant to the problem. |
+| Initial understanding and equations.pdf | My initial analysis of the problem, including the physical situation, key assumptions, and relevant equations. |
+| Intro to KE, PE, and Lagrangian equations.pdf | Introduction to kinetic energy, potential energy, and the Lagrangian formulation as applied to the system. |
+| Lagrange equations and virtual displacement.pdf | Derivation and application of the Lagrange equations using virtual displacement. |
+| Research progress - experiment.docx | Ongoing documentation of the experimental work, including the setup, procedure, observations, and preliminary results. |
+| Updated stand.mp4 | Video showing the current experimental stand and its progress. |
 
 ## Research Workflow
 
@@ -26,7 +28,7 @@ My research follows this process:
 
 ## Current Focus
 
-The current work focuses on understanding the physical behaviour of the system, particularly the role of energy, driving constraints, and non-holonomic constraints. These notes help connect the theoretical model with the experimental setup and observations.
+The current work focuses on understanding the physical behaviour of the system, particularly the role of energy, driving constraints, and non-holonomic constraints. Recent notes extend this into the Lagrangian formulation, covering kinetic and potential energy, virtual displacement, and the Lagrange equations. These notes help connect the theoretical model with the experimental setup and observations.
 
 ## Planned Additions
 
